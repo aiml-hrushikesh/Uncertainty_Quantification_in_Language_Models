@@ -1,9 +1,43 @@
-# Track 2: Uncertainty Quantification in Language Models
+# Uncertainty Quantification in Language Models
 
 ## 🧠 Objective
 This project develops and evaluates methods to estimate **uncertainty** in language model outputs at both **token** and **sentence** levels.  
 It focuses on understanding **when and how language models are confident or uncertain**, which is crucial for safety-critical or high-stakes applications.
-
+Develop methods to estimate and evaluate uncertainty at both sentence and token levels in language model outputs, focusing on practical applications where knowing confidence is crucial.
+Task Description
+Language models often generate confident-sounding text even when uncertain. Your system should:
+1. Implement uncertainty estimation techniques for an open-source LLM
+2. Evaluate uncertainty quality across different types of tasks
+3. Demonstrate practical applications of uncertainty-aware generation
+Requirements
+● Model Selection: Use smaller open-source models (e.g., Llama-7B, Mistral-7B, or smaller)
+● Granularity: Implement both token-level and sentence-level uncertainty estimation
+● Evaluation: Test on at least two different task types (e.g., factual QA, creative writing, summarization, math problems). It is up to you how you evaluate this system.
+Deliverables
+1. Code Implementation:
+○ Uncertainty estimation methods
+○ Evaluation framework with multiple metrics
+○ Visualization tools for uncertainty analysis
+2. Experimental Analysis:
+○ Compare different uncertainty estimation methods
+○ Analyze uncertainty patterns across different task types
+○ Study the relationship between uncertainty and model performance
+○ Calibration analysis with reliability diagrams
+3. Discussion:
+○ Which uncertainty methods work best for different scenarios?
+○ How does computational cost scale with uncertainty quality?
+○ What are the limitations of current approaches?
+Dataset Suggestions
+● Factual QA: Natural Questions, TriviaQA (for factual accuracy)
+● Math: GSM8K, MATH (for reasoning tasks)
+● Summarization: CNN/DailyMail, XSum (for abstractive tasks)
+● Open-ended: Writing prompts, creative tasks (for subjective evaluation)
+Evaluation Criteria:
+● Provide working code implementation
+● Include detailed analysis of your approach including motivation of the choice, design decisions, and any potential trade-offs
+● Document experimental results with metrics and visualizations
+● Discuss limitations and potential improvements
+● We value creativity, rigorous analysis, and novel approaches over perfect solutions
 ---
 
 ## 📁 Project Structure
